@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi there, I'm Navneet Singh 👋</h1>
   <h3>Android & Backend Developer | Building Scalable Systems</h3>
-  <p>I'm a 3rd-year B.Tech Computer Science and Engineering student passionate about crafting high-performance cross-platform applications and robust backend infrastructure. When I'm not writing code, I'm likely tweaking my Arch Linux environment, exploring system security, or diving into hardware integrations.</p>
+  <p>I am a software developer passionate about crafting high-performance cross-platform applications and robust backend infrastructure. When I'm not writing code, I'm likely tweaking my Arch Linux environment, exploring system security, or diving into hardware integrations.</p>
 </div>
 
 ---
@@ -10,10 +10,10 @@
 
 <div align="center">
   <!-- Auto-updating Commits, PRs, and Issues -->
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=navneetsingh-dev&show_icons=true&theme=gruvbox&include_all_commits=true&count_private=true" />
-  
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=navneetsingh-dev&show_icons=true&theme=gruvbox&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  &nbsp;
   <!-- Auto-updating Top Languages Chart -->
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=navneetsingh-dev&layout=compact&theme=gruvbox" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=navneetsingh-dev&layout=compact&theme=gruvbox" alt="Top Languages" />
 </div>
 
 ---
@@ -21,12 +21,13 @@
 ## 🚀 Tech Stack & Tools
 
 **Languages:**  
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) 
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
-**Frameworks & Mobile:**  
+**Mobile & Frameworks:**  
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) 
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
 
@@ -41,17 +42,17 @@
 ## 🛠️ Featured Engineering Projects
 
 *   **[Trackify](https://github.com/navneetsingh-dev/trackify)** 📱
-    *   A seamless, cross-platform mobile application engineered with Flutter and Dart for optimized performance.
+    *   A seamless, cross-platform mobile application engineered with Flutter and Dart, focused on optimized rendering and intuitive UI/UX.
 *   **[Distributed API Rate Limiter](https://github.com/navneetsingh-dev/api-rate-limiter)** ⚙️
-    *   A robust backend system built with Java and Redis, implementing advanced Token Bucket logic to handle high-volume traffic efficiently.
+    *   A robust backend system built with Java and Redis. Implements advanced Token Bucket logic to manage state synchronization and handle high-volume traffic efficiently.
 
 ---
 
 ## 📈 Current Focus
 
-*   Deep diving into **Data Structures and Algorithms (DSA)** for competitive problem solving.
-*   Mastering the core internals of **Operating Systems (OS)**, **Database Management Systems (DBMS)**, and **Computer Organization and Architecture (COA)**.
-*   Developing highly secure, privacy-focused application architectures.
+*   **System Architecture:** Designing distributed backend systems and exploring advanced caching and rate-limiting strategies.
+*   **Mobile Optimization:** Improving state management, rendering performance, and cross-platform capabilities in mobile applications.
+*   **Security & Privacy:** Developing highly secure, privacy-focused application architectures and exploring system-level internals.
 
 ---
 
