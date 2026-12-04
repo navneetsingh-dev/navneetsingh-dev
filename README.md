@@ -1,65 +1,32 @@
-<div align="center">
-  <h1>Hi there, I'm Navneet Singh 👋</h1>
-  <h3>Android & Backend Developer | Building Scalable Systems</h3>
-  <p>I am a software developer passionate about crafting high-performance cross-platform applications and robust backend infrastructure. When I'm not writing code, I'm likely tweaking my Arch Linux environment, exploring system security, or diving into hardware integrations.</p>
-</div>
+### Navneet Singh
+
+Software Engineer focused on **Android development**, **distributed backend systems**, and **systems programming**. Experienced in building offline-first mobile applications with Kotlin/Jetpack Compose, high-throughput backend services in Java/Spring Boot, and low-level tooling in Rust and C.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/navneet-singh-a11194343)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/navneetsingh-dev)
 
 ---
 
-## 📊 GitHub Analytics
+### Featured Engineering Work
 
-<div align="center">
-  <!-- Auto-updating Commits, PRs, and Issues -->
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=navneetsingh-dev&show_icons=true&theme=gruvbox&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  &nbsp;
-  <!-- Auto-updating Top Languages Chart -->
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=navneetsingh-dev&layout=compact&theme=gruvbox" alt="Top Languages" />
-</div>
+#### **Open Source Contributions**
+* **[WordPress-Android](https://github.com/wordpress-mobile/WordPress-Android)** — Resolved offline publish feedback and background `WorkManager` upload enqueuing behavior (`PR #23565`), ensuring deterministic state observation across editor lifecycles.
+* **[hot_note](https://github.com/navneetsingh-dev/hot_note)** — Fixed coroutine scope and ViewModel lifecycle memory leaks (`#26`) and implemented Bluetooth P2P sync with SQLDelight persistence in Kotlin Multiplatform.
 
----
+#### **Systems & Native Tooling**
+* **[mgit-gui](https://github.com/navneetsingh-dev/mgit-gui)** — Cross-platform desktop GUI client built with Kotlin Multiplatform and Compose Desktop, bridged to the core Rust engine via `uniffi` FFI bindings.
+* **[p6-cpu-simulator](https://github.com/navneetsingh-dev/p6-cpu-simulator)** — Cycle-tracking Intel Pentium (P6) architecture simulator implementing general-purpose registers (`EAX`–`ESP`), status flags (`ZF`, `SF`), and stack/memory execution instructions.
 
-## 🚀 Tech Stack & Tools
-
-**Languages:**  
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) 
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
-**Mobile & Frameworks:**  
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) 
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
-
-**Backend, DB & Systems:**  
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) 
-![Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white) 
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
+#### **Backend & Full-Stack Systems**
+* **[api-rate-limiter](https://github.com/navneetsingh-dev/api-rate-limiter)** — Distributed Token Bucket rate-limiting service engineered with Java, Spring Boot AOP, and Redis for low-latency request throttling.
+* **[VoidWings E-Commerce Platform](https://github.com/navneetsingh-dev/classy_fashion)** — Full-stack commerce platform built with React, TypeScript, Vite, Node.js, and MongoDB/Supabase, featuring Razorpay UPI checkout, OAuth authentication, and automated order webhooks.
 
 ---
 
-## 🛠️ Featured Engineering Projects
+### Core Technical Stack
 
-*   **[Trackify](https://github.com/navneetsingh-dev/trackify)** 📱
-    *   A seamless, cross-platform mobile application engineered with Flutter and Dart, focused on optimized rendering and intuitive UI/UX.
-*   **[Distributed API Rate Limiter](https://github.com/navneetsingh-dev/api-rate-limiter)** ⚙️
-    *   A robust backend system built with Java and Redis. Implements advanced Token Bucket logic to manage state synchronization and handle high-volume traffic efficiently.
-
----
-
-## 📈 Current Focus
-
-*   **System Architecture:** Designing distributed backend systems and exploring advanced caching and rate-limiting strategies.
-*   **Mobile Optimization:** Improving state management, rendering performance, and cross-platform capabilities in mobile applications.
-*   **Security & Privacy:** Developing highly secure, privacy-focused application architectures and exploring system-level internals.
-
----
-
-## 📫 Let's Connect
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/navneet-singh-a11194343/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</div>
+| Domain | Technologies |
+| :--- | :--- |
+| **Android & Mobile** | Kotlin, Jetpack Compose, Coroutines, StateFlow, ViewModel, Kotlin Multiplatform, SQLDelight, WorkManager |
+| **Backend & Distributed** | Java (21/25), Spring Boot, Spring AOP, Node.js, Redis, MongoDB, PostgreSQL/Supabase, Oracle SQL, Docker |
+| **Systems & Languages** | C, Python, TypeScript, Bash/Zsh, Linux (Fedora / Arch) |
